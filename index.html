@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sport Website</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <header>
+    <div class="logo"></div>
+    <button class="menu-btn" onclick="toggleNav()">☰</button>
+    
+    <nav id="nav">
+      <a href="index.html" class="nav-btn">Home</a>
+      <a href="calorie.html" class="nav-btn">Calorie Calculator</a>
+      <a href="workout.html" class="nav-btn">Home Workouts</a>
+      <a href="11.html" class="nav-btn">Healthy Tips</a>
+    </nav>
+    
+
+    <div class="toggle-container">
+      <a href="signup.php" id="signupBtn" class="switch-btn active">Sign Up</a>
+      <a href="login.php" id="loginBtn" class="switch-btn">Log in</a>
+    </div>
+
+    <!-- زر الوضع النهاري/الليلي -->
+    <button id="mode-toggle" class="mode-toggle-btn">🌙</button>
+  </header>
+
+  <main>
+    <div class="content">
+      <h1>It's not in your geens<br><span>it's in your greens!</span></h1>
+      <p>
+       By using our website, you’ll discover the perfect mix of healthy meals and simple home workouts. Build a strong body and a fresh mind, one click at a time.
+It’s not fate — it’s your food, your movement, your power.      
+      </p>
+      <div class="buttons">
+        <a href="calorie.html" class="btn">Calorie Calculator</a>
+        <a href="whysport.html" class="btn-outline">why sport ! </a>
+        
+      </div>
+      
+      
+  </main>
+
+  <footer>
+    <div class="socials">
+      <a href="#"><img src="facebook-icon.png" alt="Facebook" /></a>
+      <a href="#"><img src="instagram-icon.png" alt="Instagram" /></a>
+      <a href="#"><img src="linkedin-icon.png" alt="LinkedIn" /></a>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const signupBtn = document.getElementById("signupBtn");
+      const loginBtn = document.getElementById("loginBtn");
+
+      signupBtn.addEventListener("click", () => {
+        signupBtn.classList.add("active");
+        loginBtn.classList.remove("active");
+      });
+
+      loginBtn.addEventListener("click", () => {
+        loginBtn.classList.add("active");
+        signupBtn.classList.remove("active");
+      });
+
+      // زر التبديل بين الوضعين
+      const modeToggle = document.getElementById("mode-toggle");
+      modeToggle.addEventListener("click", () => {
+        document.body.classList.toggle("dark-mode");
+        modeToggle.textContent = document.body.classList.contains("dark-mode") ? "☀️" : "🌙";
+      });
+    });
+  </script>
+
+</body>
+</html>

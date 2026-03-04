@@ -1,0 +1,209 @@
+/* Style global */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    padding: 20px;
+  }
+  
+  h1 {
+    text-align: center;
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 30px;
+  }
+  
+  form {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+  }
+  
+  label {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    display: block;
+    color: #555;
+  }
+  
+  input,
+  select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    color: #555;
+  }
+  
+  input[type="number"],
+  select {
+    cursor: pointer;
+  }
+  
+  button {
+    background-color: #0a7c34;
+    color: white;
+    font-size: 1.1rem;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s ease;
+  }
+  
+  button:hover {
+    background-color: #0056b3;
+  }
+  
+  .results {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 100%;
+    max-width: 500px;
+    margin: 20px auto;
+    display: none; /* Masqué au départ */
+  }
+  
+  .results h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 15px;
+  }
+  
+  .results p {
+    font-size: 1rem;
+    margin: 10px 0;
+  }
+  
+  #calories, #protein, #carbs, #fat {
+    font-weight: bold;
+    color: #007BFF;
+  }
+  
+  /* Media Queries pour les petits écrans (téléphones) */
+  @media (max-width: 600px) {
+    h1 {
+      font-size: 1.5rem;
+    }
+  
+    form {
+      padding: 20px;
+      max-width: 100%;
+    }
+  
+    label {
+      font-size: 0.9rem;
+    }
+  
+    input,
+    select {
+      font-size: 0.9rem;
+      padding: 8px;
+    }
+  
+    button {
+      font-size: 1rem;
+      padding: 10px;
+    }
+  
+    .results h2 {
+      font-size: 1.2rem;
+    }
+  
+    .results p {
+      font-size: 0.9rem;
+    }
+  }
+  
+  /* Media Queries pour les grands écrans (tablettes, ordinateurs) */
+  @media (min-width: 1024px) {
+    form {
+      max-width: 800px; /* Plus large sur les grands écrans */
+      padding: 40px;
+    }
+  
+    h1 {
+      font-size: 2.5rem;
+    }
+  
+    label {
+      font-size: 1.1rem;
+    }
+  
+    input,
+    select {
+      font-size: 1.1rem;
+      padding: 12px;
+    }
+  
+    button {
+      font-size: 1.2rem;
+      padding: 14px;
+    }
+  
+    .results h2 {
+      font-size: 1.4rem;
+    }
+  
+    .results p {
+      font-size: 1.1rem;
+    }
+  }
+  
+  /* Media Queries pour les écrans très grands (ex: grands écrans ou bureau) */
+  @media (min-width: 1440px) {
+    form {
+      max-width: 1000px; /* Encore plus large sur les très grands écrans */
+      padding: 50px;
+    }
+  
+    h1 {
+      font-size: 3rem;
+    }
+  
+    label {
+      font-size: 1.2rem;
+    }
+  
+    input,
+    select {
+      font-size: 1.2rem;
+      padding: 14px;
+    }
+  
+    button {
+      font-size: 1.3rem;
+      padding: 16px;
+    }
+  
+    .results h2 {
+      font-size: 1.6rem;
+    }
+  
+    .results p {
+      font-size: 1.2rem;
+    }
+  }
+  
+  

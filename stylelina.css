@@ -1,0 +1,31 @@
+/* Vidéo en arrière-plan plein écran */
+.video-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  z-index: -1; /* pour que le contenu passe par-dessus */
+}
+
+.video-background video {
+  min-width: 100%;
+  min-height: 100%;
+  object-fit: cover;
+}
+
+/* Pour rendre le texte noir et bien lisible */
+.content, header, main, footer {
+  position: relative;
+  z-index: 1;
+  color: black;
+}
+
+/* Tu peux aussi ajouter un léger fond blanc transparent aux blocs de texte pour plus de lisibilité */
+.content p, .content h1 {
+  background-color: rgba(255, 255, 255, 0.6);
+  display: inline-block;
+  padding: 0.5em 1em;
+  border-radius: 8px;
+}
